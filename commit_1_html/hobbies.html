@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My hobbies</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe"
+      crossorigin="anonymous"
+    />
+
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <style>
+      .card {
+        border-radius: 1em;
+        text-align: center;
+        padding: 1em;
+      }
+      .card:hover {
+        background-color: rgba(0, 0, 0, 0.1);
+      }
+      .card img {
+        border-radius: 50%;
+        width: 60%;
+        margin: auto;
+      }
+      .card-body {
+        border: 0;
+      }
+    </style>
+
+    <script
+      type="module"
+      src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-1a/pXj49ZQ1aHEmrJ+gMw1otqoVsYwlEnlD8mIfY2TV03r20Y0CN7uqx1tQogjPL"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    <nav class="navbar sm:navbar-expand bg-1 fg-2" data-bs-theme="dark">
+      <div class="container">
+        <a class="navbar-brand p-0" href="/">
+          <img src="KB.png" alt="Home" width="40" />
+        </a>
+
+        <button
+          class="btn-icon navbar-toggler"
+          type="button"
+          data-bs-toggle="drawer"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon" aria-hidden="true"></span>
+        </button>
+
+        <dialog
+          class="drawer drawer-end"
+          tabindex="-1"
+          id="navbarNav"
+          aria-labelledby="navbarNavLabel"
+        >
+          <div class="drawer-header">
+            <h4 class="drawer-title" id="navbarNavLabel">Menu</h4>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="drawer"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="drawer-body">
+            <ul
+              class="navbar-nav w-100 d-flex flex-row align-items-center gap-3 position-relative"
+            >
+              <li class="nav-item">
+                <a class="nav-link" aria-current="page" href="index.html"
+                  >Home</a
+                >
+              </li>
+              <li class="nav-item">
+                <a
+                  class="nav-link active"
+                  aria-current="page"
+                  href="hobbies.html"
+                  >My hobbies</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" aria-current="page" href="about_me.html"
+                  >About me</a
+                >
+              </li>
+              <li class="nav-item ms-auto">
+                <a
+                  class="nav-link text-danger fw-bold"
+                  href="https://mail.google.com/mail/u/0/?fs=1&tf=cm&source=mailto&to=your-email@example.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Contact me
+                </a>
+              </li>
+            </ul>
+          </div>
+        </dialog>
+      </div>
+    </nav>
+
+    <div class="container my-5">
+      <div class="row row-cols-1 md:row-cols-2 lg:row-cols-3 g-8">
+        <div class="col">
+          <section class="card">
+            <img
+              src="images/hobbies/Computer_Games.jpg"
+              class="img-fluid rounded"
+              style="width: 400px; height: 400px; object-fit: cover"
+              alt="Computer Games"
+            />
+            <div class="card-body flex flex-col items-center">
+              <h4 class="card-title">Playing Computer Games</h4>
+              <p class="card-text">
+                I treat video games as a form of casual interactive cinema. I
+                don’t spend too hours playing, but when I do, I truly enjoy
+                exploring immersive worlds and testing my quick reflexes after a
+                long, busy day.
+              </p>
+              <div class="text-center">
+                <a
+                  href="games.html"
+                  class="btn-solid theme-primary"
+                  >About My Computer Games</a
+                >
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <div class="col">
+          <section class="card text">
+            <img
+              src="images/hobbies/Guitar.jpg"
+              class="img-fluid rounded"
+              style="width: 400px; height: 400px; object-fit: cover"
+              alt="Guitar"
+            />
+            <div class="card-body">
+              <h4 class="card-title">Playing The Guitar</h4>
+              <p class="card-text">
+                Music is my escape, and the guitar is my best friend. Nothing
+                beats the feeling of picking up the instrument, strumming the
+                first chords, and watching a beautiful melody come alive under
+                my fingers.
+              </p>
+              <div class="text-center">
+                <a href="guitar.html" class="btn-solid theme-primary"
+                  >About My Music</a
+                >
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <div class="col">
+          <section class="card">
+            <img
+              src="images/hobbies/Learning_English.jpg"
+              class="img-fluid rounded"
+              style="width: 400px; height: 400px; object-fit: cover"
+              alt="English"
+            />
+            <div class="card-body">
+              <h4 class="card-title">Learning English</h4>
+              <p class="card-text">
+                For me, learning English is the ultimate key to the world. It’s
+                not about boring grammar drills; it’s an exciting process of
+                opening new doors, understanding movies, and challenging my
+                brain every day.
+              </p>
+              <div class="text-center">
+                <a
+                  href="english.html"
+                  class="btn-solid theme-primary"
+                  >About My English</a
+                >
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <div class="col">
+          <section class="card">
+            <img
+              src="images/hobbies/Sport.jpg"
+              class="img-fluid rounded"
+              style="width: 400px; height: 400px; object-fit: cover"
+              alt="Sport"
+            />
+            <div class="card-body">
+              <h4 class="card-title">Sport</h4>
+              <p class="card-text">
+                Doing sports keeps me sharp. It’s all about physical power,
+                motion, and resetting the mind. I love pushing my limits,
+                feeling that amazing boost of health, and staying strong both
+                inside and out.
+              </p>
+              <div class="text-center">
+                <a
+                  href="sport.html"
+                  class="btn-solid theme-primary"
+                  >About My Sport</a
+                >
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <div class="col">
+          <section class="card">
+            <img
+              src="images/hobbies/Programming.JPG"
+              class="img-fluid rounded"
+              style="width: 400px; height: 400px; object-fit: cover"
+              alt="Programming"
+            />
+            <div class="card-body">
+              <h4 class="card-title">Programming</h4>
+              <p class="card-text">
+                Coding is pure logical magic. You write lines of text, and they
+                transform into working digital projects. I genuinely love
+                solving complex logic puzzles and building something useful
+                completely from scratch.
+              </p>
+              <div class="text-center">
+                <a
+                  href="programming.html"
+                  class="btn-solid theme-primary"
+                  >About My Programming</a
+                >
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <div class="col">
+          <section class="card">
+            <img
+              src="images/hobbies/Drawing.jpg"
+              class="img-fluid rounded"
+              style="width: 400px; height: 400px; object-fit: cover"
+              alt="Drawing"
+            />
+            <div class="card-body">
+              <h4 class="card-title">Drawing</h4>
+              <p class="card-text">
+                A simple pencil and a piece of paper can capture anything.
+                Recreating beautiful artworks is incredibly relaxing. I lose
+                track of time sketching smooth lines and perfecting shades to
+                make details pop.
+              </p>
+              <div class="text-center">
+                <a
+                  href="drawing.html"
+                  class="btn-solid theme-primary"
+                  >About My Drawings</a
+                >
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
